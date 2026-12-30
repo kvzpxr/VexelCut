@@ -1,0 +1,36 @@
+# Gradle & Build Outputs
+.gradle/
+build/
+app/build/
+output/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local configuration
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+
+# IDE files (keep .vscode tasks/settings for VS Code workflow)
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs & Profiling
+*.log
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
